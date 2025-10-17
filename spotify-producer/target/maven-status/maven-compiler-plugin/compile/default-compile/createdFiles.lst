@@ -1,0 +1,6 @@
+io/confluent/developer/connect/TopicToSend.class
+io/confluent/developer/connect/SpotifyPresences.class
+io/confluent/developer/connect/SlackAlert.class
+io/confluent/developer/connect/SpotifySchema.class
+io/confluent/developer/connect/SpotifyPresences$UserTuple.class
+io/confluent/developer/connect/KafkaTopicManager.class

@@ -1,0 +1,31 @@
+version: "3.7"
+services:
+
+  spotify-api:
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file: .env
+    networks:
+    - default
+
+    environment:
+      - SPOTIFY_ENABLED=true
+      - presence_type=spotify
+
+  spotify-no-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file: .env
+    networks:
+    - default
+   
+    environment:
+      - SPOTIFY_ENABLED=false
+      - presence_type=spotify
+      
+networks:
+  my-network:
+    driver: bridge
